@@ -1,0 +1,14 @@
+/Users/ziyaddinmusayev/Desktop/Project1/bin/Debug/net9.0/Project1
+/Users/ziyaddinmusayev/Desktop/Project1/bin/Debug/net9.0/Project1.deps.json
+/Users/ziyaddinmusayev/Desktop/Project1/bin/Debug/net9.0/Project1.runtimeconfig.json
+/Users/ziyaddinmusayev/Desktop/Project1/bin/Debug/net9.0/Project1.dll
+/Users/ziyaddinmusayev/Desktop/Project1/bin/Debug/net9.0/Project1.pdb
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.AssemblyInfoInputs.cache
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.AssemblyInfo.cs
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.csproj.CoreCompileInputs.cache
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.dll
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/refint/Project1.dll
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.pdb
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/Project1.genruntimeconfig.cache
+/Users/ziyaddinmusayev/Desktop/Project1/obj/Debug/net9.0/ref/Project1.dll
